@@ -17,7 +17,7 @@
         <ul>
             <li><a href="index.php">Home</a></li>
             <li><a href="menu.php">Menu</a></li>
-            <li><a href="bundles.php">Party Packs</a></li>
+            <li><a href="functions.php">Stocks</a></li>
             <li><a href="contact.php">Contact</a></li>
         </ul>
     </nav>
